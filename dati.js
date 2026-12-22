@@ -4,7 +4,7 @@
 */
 window.DATI = {
   // Gol segnati in tutto il Torneo delle Leve. Scrivi il numero al posto di null, per esempio: gol: 187,
-  gol: null,
+  gol: 187,
 
   // true = foto in bianco e nero, false = foto a colori
   fotoInBiancoENero: true,
